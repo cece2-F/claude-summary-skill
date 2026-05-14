@@ -1,0 +1,23 @@
+{
+  "skill_name": "summary",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我总结一下刚才你都做了哪些操作",
+      "expected_output": "A concise list of operations with tool names, targets, and purpose explanations in Chinese",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "能给个操作摘要吗？我想回顾一下",
+      "expected_output": "A concise list of operations with tool names, targets, and purpose explanations in Chinese",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "你在这个会话里都干了什么？给我列一下",
+      "expected_output": "A concise list of operations with tool names, targets, and purpose explanations in Chinese",
+      "files": []
+    }
+  ]
+}
